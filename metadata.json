@@ -1,0 +1,5 @@
+{
+  "name": "SecureDocs AI Document Manager",
+  "description": "An intelligent document management application that allows users to securely store, categorize, and manage their important files. It features AI-powered document analysis to automatically suggest categories and names for uploaded files, simplifying organization.",
+  "requestFramePermissions": []
+}
